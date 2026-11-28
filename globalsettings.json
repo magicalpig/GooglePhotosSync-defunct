@@ -1,12 +1,12 @@
 {
     "MachineSettings": {
         "MyDesktop": {
-            "XXXSourceDir": "D:/Videos",
+            "SourceDir": "D:/Videos",
             "FFMpegPath": "c:/ffmpeg/bin/",
             "DbFilePath": "C:/path/to/video_files.db"
         },
         "MyLaptop": {
-            "XXXSourceDir": "c:/temp",
+            "SourceDir": "c:/temp",
             "FFMpegPath": "c:/ffmpeg/bin/",
             "DbFilePath": "C:/temp/video_files.db"
         }
