@@ -21,7 +21,7 @@
     var gptkMainTemplate = `
 <div class="overlay"></div>
 <div id="confirmationModal" style="display: none;">
-    <p id="confirmationMessage">ROB</p>
+    <p id="confirmationMessage"></p>
     <button id="yesButton">Yes</button>
     <button id="noButton">No</button>
 </div>

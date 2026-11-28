@@ -1,4 +1,4 @@
-# VideoScraper Solution
+# GooglePhotosSync (old C# version)
 Gather info about videos uploaded to Google Photos and present in local filesystem.  
 Details are stored in a SQLite database named video_files.db.
 The purpose of this solution is to identify 
@@ -56,7 +56,7 @@ Within any or all of these settings files you can have machine-specific settings
 Here is an example of what a settings file could look like:
 ```json{
   "Settings": {
-    "LocalUserId": "Rob",    
+    "LocalUserId": "your-name",    
     "PageLimitGoogle": 1,  
     "FreshDatabase": false,
     "GoogleClientId": "your-client-id-here"
@@ -67,11 +67,11 @@ Here is an example of what a settings file could look like:
     }  
   },  
   "MachineSettings": {  
-    "DellStudioXPS8000" : {
-      "SourceDir": "D:/homevideos",
+    "MyDesktop" : {
+      "SourceDir": "D:/Videos",
       "FFMpegPath": "c:/ffmpeg/bin/"
     },
-    "WINDOWS-DU9EAQV" : {
+    "MyLaptop" : {
       "SourceDir": "c:/temp",
       "FFMpegPath": "c:/ffmpeg/binx/"
     }

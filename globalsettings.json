@@ -1,11 +1,11 @@
 {
     "MachineSettings": {
-        "DellStudio": {
-            "XXXSourceDir": "D:/homevideos",
+        "MyDesktop": {
+            "XXXSourceDir": "D:/Videos",
             "FFMpegPath": "c:/ffmpeg/bin/",
-            "DbFilePath": "C:/Users/Rance/Coding/VideoScraper/video_files.db"
+            "DbFilePath": "C:/path/to/video_files.db"
         },
-        "WINDOWS-DU9EAQV": {
+        "MyLaptop": {
             "XXXSourceDir": "c:/temp",
             "FFMpegPath": "c:/ffmpeg/bin/",
             "DbFilePath": "C:/temp/video_files.db"
